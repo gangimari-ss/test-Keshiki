@@ -1,0 +1,41 @@
+.mobile-menu {
+    display: none;
+}
+
+.menu-list {
+    width: 100%;
+    max-width: 1030px;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,240px);
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 20px;
+}
+
+.menu-container h2 {
+    text-align: center;
+}
+
+.menu-item {
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media(max-width:800px) { 
+    main{
+        padding-top: 30px;
+    }
+
+    .menu-list {
+        grid-template-columns: repeat(auto-fit,120px);
+    }
+    .menu-item {
+        font-size: 12px;
+    }
+}
